@@ -89,10 +89,10 @@ Some of my interests go beyond conventional development.
 
 ### 05 / GITHUB TRANSMISSION 📡
 
-<p align="center">
+<!-- <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=NjanyanaJayteeXaba&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF" alt="GitHub statistics"/>
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NjanyanaJayteeXaba&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" alt="Most used languages"/>
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=NjanyanaJayteeXaba&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" width="90%" alt="GitHub contribution streak"/>
